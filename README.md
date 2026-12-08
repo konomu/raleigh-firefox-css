@@ -1,12 +1,14 @@
 # Raleigh Stylesheet for Firefox
 
-[insert images, maybe videos]
-
-Raleigh for Firefox is CSS designed to emulate the look of the Raleigh theme, the default theme for GTK 2. If you have a GTK-based desktop environment, it will look well with [gtk-theme-raleigh](https://github.com/thesquash/gtk-theme-raleigh/) (from GitHub user thesquash), a modern GTK system theme which is accurate to Raleigh as it originally looked.
+Raleigh for Firefox is CSS designed to emulate the look of the Raleigh theme, the default theme for GTK 2. If you have a GTK-based desktop environment, it will look well with [gtk-theme-raleigh](https://github.com/thesquash/gtk-theme-raleigh/) (from GitHub user thesquash), a modern GTK system theme which is accurate to Raleigh as it originally looked. Most icons included with this style sheet are from that repo.
 
 This CSS supports both light and dark mode, which can be configured in Firefox settings. It will change colors and icons based on your browser setting, so there is no need for separate user sheets.
 
 Furthermore, there is styling for both vertical tab and horizontal tab users.
+
+![light](./readme-images/light-horizontaltabs.png)
+
+![dark](./readme-images/dark-verticaltabs.png)
 
 ## Installation
 
@@ -30,7 +32,7 @@ You should now see your profile folder open in your file manager.
 
 ### 3. Download the code in this repository.
 
-You may clone the repository, or run wget //TODO
+You may clone the repository, or download raleigh-firefox-css-1.0.zip from [Releases](https://github.com/konomu/raleigh-firefox-css/releases/).
 
 ### 4. Copy the folder
 
